@@ -1,0 +1,76 @@
+13.0s 1 Shape of X_train_processed_df: (5455, 42)
+83.5s 2 Final feature names: ['pca0' 'pca1' 'pca2' 'pca3' 'pca4' 'pca5' 'pca6' 'pca7' 'pca8' 'pca9'
+83.5s 3 'pca10' 'pca11' 'pca12' 'pca13' 'pca14' 'pca15' 'pca16' 'pca17' 'pca18'
+83.5s 4 'pca19' 'pca20' 'pca21' 'pca22' 'pca23' 'pca24' 'pca25' 'pca26' 'pca27'
+83.5s 5 'pca28' 'pca29' 'pca30' 'pca31' 'pca32' 'pca33' 'pca34' 'pca35' 'pca36'
+83.5s 6 'pca37' 'pca38' 'pca39' 'pca40' 'pca41']
+95.7s 7 Training Random Forest...
+150.0s 8 Random Forest - Done
+150.0s 9 Training Logistic Regression...
+161.1s 10 Logistic Regression - Done
+161.1s 11 Training SVM...
+281.4s 12 SVM - Done
+281.4s 13 Training AdaBoost...
+316.0s 14 AdaBoost - Done
+316.0s 15 Training Gradient Boosting...
+478.6s 16 Gradient Boosting - Done
+478.6s 17 Training XGBoost...
+492.9s 18 XGBoost - Done
+492.9s 19 Training ANN...
+527.0s 20 ANN - Done
+527.0s 21 Model  Accuracy  Precision    Recall  F1 Score   ROC AUC
+527.0s 22 0        Random Forest  0.934751   0.304348  0.795455  0.440252  0.931379
+527.0s 23 1  Logistic Regression  0.870235   0.175610  0.818182  0.289157  0.943182
+527.0s 24 2                  SVM  0.906891   0.178295  0.522727  0.265896  0.895919
+527.0s 25 3             AdaBoost  0.895161   0.196319  0.727273  0.309179  0.911088
+527.0s 26 4    Gradient Boosting  0.924487   0.243478  0.636364  0.352201  0.893457
+527.0s 27 5              XGBoost  0.931085   0.288136  0.772727  0.419753  0.936174
+527.0s 28 6                  ANN  0.922287   0.232759  0.613636  0.337500  0.911157
+527.6s 29 
+527.6s 30 Baseline Model:
+527.6s 31 precision    recall  f1-score   support
+527.6s 32 
+527.6s 33 0       0.97      1.00      0.98      1320
+527.6s 34 1       0.00      0.00      0.00        44
+527.6s 35 
+527.6s 36 accuracy                           0.97      1364
+527.6s 37 macro avg       0.48      0.50      0.49      1364
+527.6s 38 weighted avg       0.94      0.97      0.95      1364
+527.6s 39 
+527.6s 40 ROC AUC Score: 0.5
+527.6s 41 Confusion Matrix:
+527.6s 42 [[1320    0]
+527.6s 43 [  44    0]]
+837.0s 44 Accuracy: 0.9450146627565983
+837.0s 45 Precision: 0.3402061855670103
+837.0s 46 Recall: 0.75
+837.0s 47 F1 Score: 0.4680851063829786
+837.0s 48 ROC AUC: 0.9307506887052341
+837.3s 49 Confusion Matrix:
+837.3s 50 [[1256   64]
+837.3s 51 [  11   33]]
+837.3s 52 True Negatives (TN): 1256
+837.3s 53 False Positives (FP - Type I Error): 64
+837.3s 54 False Negatives (FN - Type II Error): 11
+837.3s 55 True Positives (TP): 33
+837.3s 56 Accuracy: 0.9450146627565983
+837.3s 57 Precision: 0.3402061855670103
+837.3s 58 Recall: 0.75
+837.3s 59 F1 Score: 0.4680851063829786
+837.3s 60 ROC AUC: 0.9307506887052341
+838.8s 61 [0 0 0 ... 0 0 1]
+847.8s 62 /opt/conda/lib/python3.10/site-packages/traitlets/traitlets.py:2930: FutureWarning: --Exporter.preprocessors=["remove_papermill_header.RemovePapermillHeader"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.
+847.8s 63 warn(
+847.9s 64 [NbConvertApp] WARNING | Config option `kernel_spec_manager_class` not recognized by `NbConvertApp`.
+847.9s 65 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+848.5s 66 [NbConvertApp] Writing 1301305 bytes to __notebook__.ipynb
+850.1s 67 /opt/conda/lib/python3.10/site-packages/traitlets/traitlets.py:2930: FutureWarning: --Exporter.preprocessors=["nbconvert.preprocessors.ExtractOutputPreprocessor"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.
+850.1s 68 warn(
+850.1s 69 [NbConvertApp] WARNING | Config option `kernel_spec_manager_class` not recognized by `NbConvertApp`.
+850.1s 70 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+851.4s 71 [NbConvertApp] Support files will be in __results___files/
+851.4s 72 [NbConvertApp] Making directory __results___files
+851.4s 73 [NbConvertApp] Making directory __results___files
+851.4s 74 [NbConvertApp] Making directory __results___files
+851.4s 75 [NbConvertApp] Making directory __results___files
+851.4s 76 [NbConvertApp] Writing 610318 bytes to __results__.html
